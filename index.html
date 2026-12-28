@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>소개 및 앱 구상</title>
+<style>
+  :root {
+    --ink: #1b1b1f;
+    --muted: #8b8f98;
+    --bg: #f4f5f7;
+    --card: #ffffff;
+    --accent: #0064ff;
+    --line: #e9eaed;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { font-size: 20px; }
+
+  body {
+    margin: 0;
+    padding: clamp(1.75rem, 4vw, 4rem) clamp(1.25rem, 4vw, 3rem);
+    background: var(--bg);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo",
+      "Malgun Gothic", "Noto Sans KR", "Segoe UI", sans-serif;
+    font-size: clamp(1.4rem, 2.2vw, 2.2rem);
+    line-height: 1.6;
+    letter-spacing: -0.01em;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page {
+    max-width: 44rem;
+    margin: 0 auto;
+  }
+
+  .profile {
+    display: block;
+    width: clamp(7rem, 16vw, 9rem);
+    aspect-ratio: 1;
+    margin: 0 auto 1.25rem;
+    border: 4px solid #ffffff;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 4px 16px rgba(16, 24, 40, 0.12);
+  }
+
+  header {
+    text-align: center;
+    margin-bottom: clamp(1.75rem, 4vw, 3rem);
+  }
+
+  h1 {
+    margin: 0 0 0.5rem;
+    font-size: clamp(2.4rem, 6vw, 4.2rem);
+    font-weight: 800;
+    line-height: 1.25;
+    letter-spacing: -0.03em;
+  }
+
+  .rule {
+    width: 5rem;
+    height: 0.4rem;
+    margin: 0 auto;
+    border-radius: 999px;
+    background: var(--accent);
+  }
+
+  .item {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    gap: clamp(1rem, 2.5vw, 1.75rem);
+    align-items: start;
+    margin-bottom: clamp(1rem, 2.5vw, 1.5rem);
+    padding: clamp(1.5rem, 3.5vw, 2.25rem);
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 1.5rem;
+    box-shadow: 0 1px 2px rgba(16, 24, 40, 0.04), 0 8px 24px rgba(16, 24, 40, 0.04);
+  }
+
+  .num {
+    display: grid;
+    place-items: center;
+    width: clamp(2.75rem, 5vw, 3.25rem);
+    height: clamp(2.75rem, 5vw, 3.25rem);
+    border-radius: 0.9rem;
+    background: #eaf0ff;
+    color: var(--accent);
+    font-size: clamp(1.15rem, 2.2vw, 1.6rem);
+    font-weight: 700;
+    line-height: 1;
+  }
+
+  h2 {
+    margin: 0 0 0.4rem;
+    font-size: clamp(1.5rem, 2.8vw, 2.1rem);
+    font-weight: 700;
+    line-height: 1.4;
+    color: var(--ink);
+    letter-spacing: -0.02em;
+  }
+
+  p {
+    margin: 0;
+    color: #3d3f45;
+    font-weight: 400;
+    overflow-wrap: break-word;
+  }
+
+  .note {
+    margin-top: clamp(1.5rem, 3vw, 2rem);
+    text-align: center;
+    font-size: clamp(0.9rem, 1.3vw, 1.05rem);
+    color: var(--muted);
+  }
+
+  .blog-button {
+    display: block;
+    width: fit-content;
+    margin: 0 auto;
+    padding: 0.9rem 2rem;
+    border-radius: 999px;
+    background: var(--accent);
+    color: #ffffff;
+    font-size: clamp(1rem, 1.8vw, 1.25rem);
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 6px 18px rgba(0, 100, 255, 0.28);
+  }
+
+  .blog-button:hover {
+    background: #0057e6;
+  }
+
+  .blog-button:active {
+    transform: translateY(1px);
+  }
+
+  @media (max-width: 30rem) {
+    .item {
+      grid-template-columns: 1fr;
+    }
+
+    .num {
+      width: 2.25rem;
+      height: 2.25rem;
+      font-size: 1.1rem;
+    }
+  }
+</style>
+</head>
+<body>
+  <main class="page">
+    <img class="profile" src="profile.jpg.jpg" alt="프로필 사진">
+
+    <header>
+      <h1>소개 및 앱 구상</h1>
+      <div class="rule" aria-hidden="true"></div>
+    </header>
+
+    <section class="item" aria-labelledby="item-1">
+      <span class="num" aria-hidden="true">1</span>
+      <div>
+        <h2 id="item-1">이름과 소개</h2>
+        <p>최대한</p>
+      </div>
+    </section>
+
+    <section class="item" aria-labelledby="item-2">
+      <span class="num" aria-hidden="true">2</span>
+      <div>
+        <h2 id="item-2">주요 경험</h2>
+        <p>틱톡 코리아 콘텐츠 및 EP 검수 4년, 커뮤니티 가이드라인에 따라 게시물과 신고 건의 제재 여부를 판단</p>
+      </div>
+    </section>
+
+    <section class="item" aria-labelledby="item-3">
+      <span class="num" aria-hidden="true">3</span>
+      <div>
+        <h2 id="item-3">AI에게 맡기고 싶은 일</h2>
+        <p>AIGC 저작권과 윤리성 판단을 스스로 하여 창작의 자유와 잠재적 위험성, 두 마리 토끼를 다 잡아내는 업무</p>
+      </div>
+    </section>
+
+    <section class="item" aria-labelledby="item-4">
+      <span class="num" aria-hidden="true">4</span>
+      <div>
+        <h2 id="item-4">만들고 싶은 앱</h2>
+        <p>SNS 기능이 주된 신규 앱의 악성 콘텐츠를 자동 검열하는 앱으로, 게시 전후 검사에서 기준을 확인하고 위반 시 신고와 이용 제한 절차를 안내하는 흐름</p>
+      </div>
+    </section>
+
+    <p class="note">외부 라이브러리 없이 만든 단일 HTML 파일입니다.</p>
+
+    <a class="blog-button" href="https://blog.naver.com/skdlxm777" target="_blank" rel="noopener noreferrer">내 블로그</a>
+  </main>
+</body>
+</html>

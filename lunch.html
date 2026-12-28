@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>이번 주 점심 메뉴 후보</title>
+  <style>
+    :root {
+      --bg: #f5f7fa;
+      --card: #ffffff;
+      --text: #1f2933;
+      --muted: #5f6b7a;
+      --line: #e3e8ee;
+      --accent: #2f6feb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 40px 20px;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+      line-height: 1.6;
+    }
+
+    main {
+      max-width: 820px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      padding: 32px 36px 28px;
+      box-shadow: 0 8px 24px rgba(31, 41, 51, 0.06);
+    }
+
+    h1 {
+      margin: 0 0 6px;
+      font-size: 1.5rem;
+      letter-spacing: -0.01em;
+    }
+
+    .subtitle {
+      margin: 0 0 24px;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 1rem;
+    }
+
+    caption {
+      caption-side: top;
+      text-align: left;
+      padding-bottom: 12px;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+
+    th,
+    td {
+      padding: 14px 16px;
+      text-align: left;
+      border-bottom: 1px solid var(--line);
+      vertical-align: top;
+    }
+
+    thead th {
+      background: #eef3fb;
+      color: #1b3b6f;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    tbody tr:nth-child(even) {
+      background: #fafbfd;
+    }
+
+    tbody tr:last-child td {
+      border-bottom: none;
+    }
+
+    tbody td:first-child {
+      font-weight: 700;
+      white-space: nowrap;
+      color: #1b3b6f;
+    }
+
+    @media (max-width: 560px) {
+      main {
+        padding: 24px 20px 20px;
+      }
+
+      th,
+      td {
+        padding: 12px 10px;
+        font-size: 0.95rem;
+      }
+
+      thead th {
+        white-space: normal;
+      }
+    }
+
+    @media print {
+      body {
+        background: #ffffff;
+        padding: 0;
+      }
+
+      main {
+        border: none;
+        box-shadow: none;
+        padding: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>이번 주 점심 메뉴 후보</h1>
+    <p class="subtitle">요일별로 고른 점심 메뉴 후보 5가지예요.</p>
+
+    <table>
+      <caption hidden>요일별 점심 메뉴 후보</caption>
+      <thead>
+        <tr>
+          <th scope="col">요일</th>
+          <th scope="col">메뉴 후보</th>
+          <th scope="col">참고</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <th scope="row">월요일</th>
+          <td>돈코츠 라멘</td>
+          <td>따뜻한 국물로 든든하게</td>
+        </tr>
+        <tr>
+          <th scope="row">화요일</th>
+          <td>김치찌개 백반</td>
+          <td>밥과 국물로 편안하게</td>
+        </tr>
+        <tr>
+          <th scope="row">수요일</th>
+          <td>닭가슴살 샐러드 랩</td>
+          <td>가볍게 먹는 날</td>
+        </tr>
+        <tr>
+          <th scope="row">목요일</th>
+          <td>비빔밥</td>
+          <td>채소와 밥으로 균형 잡힌 한 끼</td>
+        </tr>
+        <tr>
+          <th scope="row">금요일</th>
+          <td>초밥 도시락</td>
+          <td>마무리로 가볍게</td>
+        </tr>
+      </tbody>
+    </table>
+  </main>
+</body>
+</html>
